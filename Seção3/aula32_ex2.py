@@ -4,6 +4,7 @@ descrito, exiba a saudação apropriada. Ex.
 Bom dia 0-11, Boa tarde 12-17 e Boa noite 18-23.
 """
 # Solicita a entrada do usuário
+
 Entrada = input('Digite a hora em número inteiro: ')
 
 try:
@@ -20,4 +21,3 @@ try:
 
 except:
     print('Desculpe, você não digitou um número inteiro.')
-

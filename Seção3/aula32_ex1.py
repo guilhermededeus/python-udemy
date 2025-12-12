@@ -16,4 +16,3 @@ try:
 
 except:
     print('Não é um número inteiro!')
-
