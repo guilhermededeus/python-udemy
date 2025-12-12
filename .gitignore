@@ -1,1 +1,70 @@
-.venv
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos temporários
+*.log
+*.tmp
+*.temp
+
+# Ambientes virtuais
+venv/
+.env/
+env/
+.venv/
+
+# Configurações do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de IDEs/editors
+.vscode/
+.idea/
+*.iml
+
+# Arquivos de banco de dados locais (caso use)
+*.sqlite3
+db.sqlite3
+
+# Build / distribuição
+build/
+dist/
+*.egg-info/
+
+# Arquivos gerados por testes
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+.pytest_cache/
+pytestdebug.log
+
+# Arquivos de Django
+staticfiles/
+media/
+*.mo
+*.pot
+
+# Selenium / webdriver executáveis
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+
+# Arquivos de PySide6 / Qt
+*.qrc
+*.ui.autosave
+
+# Arquivos de ambiente
+*.env
+.env.local
+.env.production
+.env.development
+
+# Arquivos de cache diversos
+*.swp
+*.swo
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
